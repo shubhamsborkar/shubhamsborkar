@@ -45,15 +45,9 @@ Reads any S-1 or IPO prospectus straight from SEC EDGAR: five questions, every s
 
 US company financial statements, insider trades, 13F fund holdings and short interest, ready to use through a REST API, Excel, or as a connector for Claude, ChatGPT and Gemini. The [agent skills](https://github.com/shikshannivesh/skills) teach your AI to read it well. More at [shikshannivesh.com](https://shikshannivesh.com).
 
-**[Options tape for long-term investors](https://github.com/shubhamsborkar/option-tape-public-repo)**
-
-Takes a daily snapshot of the options on the stocks you own, from free end-of-day data, and surfaces contracts where activity or open interest looks unusual against their own history. It is a prompt for research, never a trade call, and it comes with a written plan for how its flags get judged over time.
-
 **[Portfolio watcher](https://github.com/shubhamsborkar/portfolio-watcher)**
 
 Watches your holdings every hour and sends you a Telegram message when results, prices, commodities, currencies, macro or headlines move them.
-
-**Research files behind Alpha with AI:** every figure traced to its filing, with the reusable Claude skills. The [SpaceX S-1 teardown](https://github.com/shubhamsborkar/spacex-ipo-analysis), the [calendar tell](https://github.com/shubhamsborkar/calendar-tell), the [selloff triage](https://github.com/shubhamsborkar/stock-selloff-triage) and the [debt waterfall skill](https://github.com/shubhamsborkar/debt-waterfall-skill).
 
 Most of the code is written with Claude Code, Codex and Grok Build, but the investing frameworks behind it are mine, and I use these tools on my own research first. Feedback and ideas are always welcome.
 
