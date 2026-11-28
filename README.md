@@ -33,13 +33,27 @@ Most of the record an investor needs is public and free, but the tools that make
 
 ## Projects
 
-**[GreekSoup: the one-person equity research desk](https://github.com/shubhamsborkar/greeksoup)**
+**[GreekSoup Desk: the one-person equity research desk](https://github.com/greeksoup/greeksoup-desk)**
 
-It runs on your own computer and keeps your book, filings, the options tape, macro, commodities and your research notes in one place, with your own AI plugged in. It is free, open source and updated regularly. More at [greeksoup.ai](https://greeksoup.ai).
+It runs on your own computer and keeps your book, 13F filings, the options tape, short interest, Congress trades, macro, commodities, your value chains and your research notes in one place, with your own AI plugged in. One line installs it. It is free, open source and updated regularly. The web version, with every US company's financials, results and filings, is at [greeksoup.ai](https://greeksoup.ai).
+
+**[S-1 Prospectus Terminal](https://github.com/greeksoup/s1-prospectus-terminal)**
+
+Reads any S-1 or IPO prospectus straight from SEC EDGAR: five questions, every statement, the flags, who owns what and how the votes are split, and what changed between amendments. Code reads the filing, no AI in the reading, and you ask the rest on the AI you already use.
+
+**[SN Data by Shikshan Nivesh](https://github.com/shikshannivesh/sn-data-examples)**
+
+US company financial statements, insider trades, 13F fund holdings and short interest, ready to use through a REST API, Excel, or as a connector for Claude, ChatGPT and Gemini. The [agent skills](https://github.com/shikshannivesh/skills) teach your AI to read it well. More at [shikshannivesh.com](https://shikshannivesh.com).
 
 **[Options tape for long-term investors](https://github.com/shubhamsborkar/option-tape-public-repo)**
 
 Takes a daily snapshot of the options on the stocks you own, from free end-of-day data, and surfaces contracts where activity or open interest looks unusual against their own history. It is a prompt for research, never a trade call, and it comes with a written plan for how its flags get judged over time.
+
+**[Portfolio watcher](https://github.com/shubhamsborkar/portfolio-watcher)**
+
+Watches your holdings every hour and sends you a Telegram message when results, prices, commodities, currencies, macro or headlines move them.
+
+**Research files behind Alpha with AI:** every figure traced to its filing, with the reusable Claude skills. The [SpaceX S-1 teardown](https://github.com/shubhamsborkar/spacex-ipo-analysis), the [calendar tell](https://github.com/shubhamsborkar/calendar-tell), the [selloff triage](https://github.com/shubhamsborkar/stock-selloff-triage) and the [debt waterfall skill](https://github.com/shubhamsborkar/debt-waterfall-skill).
 
 Most of the code is written with Claude Code, Codex and Grok Build, but the investing frameworks behind it are mine, and I use these tools on my own research first. Feedback and ideas are always welcome.
 
